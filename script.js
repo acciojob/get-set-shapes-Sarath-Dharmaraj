@@ -17,13 +17,13 @@ class Rectangle {
 	}
 }
 
-class Square extends Animal {
+class Square extends Rectangle{
 	constructor(side){
 		this.side = side
 	}
 
 	getPerimeter(){
-		return this.side ^ 2
+		return this.side * this.side
 	}
 }
 
